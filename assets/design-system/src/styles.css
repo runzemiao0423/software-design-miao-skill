@@ -1,0 +1,14 @@
+/* Scoped, opt-in primitives. Required theme values intentionally have no invented defaults. */
+.miao-ui{font-family:var(--miao-font-family);font-size:var(--miao-text-size);font-weight:var(--miao-weight-normal);color:var(--miao-text)}
+.miao-ui h1,.miao-ui h2,.miao-ui h3{font-size:var(--miao-heading-size);font-weight:var(--miao-weight-strong)}
+.miao-card,.miao-input,.miao-button,.miao-navigation{box-sizing:border-box;background:var(--miao-surface);border:1px solid var(--miao-edge);box-shadow:var(--miao-shadow);color:var(--miao-text);padding:var(--miao-space)}
+.miao-card{border-radius:var(--miao-radius-card)}.miao-input{border-radius:var(--miao-radius-input);font:inherit}.miao-button{border-radius:999px;font:inherit;background:var(--miao-accent);color:var(--miao-accent-ink);cursor:pointer}.miao-button[data-kind=danger]{color:var(--miao-danger)}
+.miao-navigation{display:flex;border-radius:999px;gap:var(--miao-space)}.miao-navigation button{font:inherit;background:transparent;border:0;color:var(--miao-text-muted);border-radius:999px;padding:var(--miao-space);cursor:pointer}.miao-navigation button[aria-current=page]{background:var(--miao-accent);color:var(--miao-accent-ink);font-weight:var(--miao-weight-strong)}
+.miao-empty-logo{opacity:var(--miao-empty-opacity)}.miao-stack{display:flex;flex-direction:column;gap:var(--miao-space)}.miao-muted{color:var(--miao-text-muted)}
+.miao-scroll-glass{pointer-events:none;opacity:var(--miao-scroll-progress,0);backdrop-filter:blur(var(--miao-scroll-blur));-webkit-backdrop-filter:blur(var(--miao-scroll-blur));mask-image:var(--miao-scroll-mask);-webkit-mask-image:var(--miao-scroll-mask)}
+.miao-card[data-hover=reference]{transition:transform 260ms ease,background 260ms ease,box-shadow 260ms ease}
+@media(hover:hover) and (pointer:fine){.miao-card[data-hover=reference]:hover{transform:translateY(-3px);background:rgb(255 255 255 / 48%)}.miao-gear:hover{transform:rotate(30deg)}}
+.miao-gear{transition:transform 350ms cubic-bezier(.22,1.22,.36,1)}.miao-gear:active{transform:rotate(30deg) scale(.93)}
+.miao-press[data-pressed=true]{transform:scale(var(--miao-press-scale))}
+.miao-ui :focus-visible{outline:revert;outline-offset:revert}
+@media(prefers-reduced-motion:reduce){.miao-card[data-hover=reference],.miao-gear{transition:none}.miao-card[data-hover=reference]:hover,.miao-gear:hover,.miao-gear:active,.miao-press[data-pressed=true]{transform:none}}

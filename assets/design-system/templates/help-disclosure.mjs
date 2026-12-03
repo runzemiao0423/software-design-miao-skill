@@ -1,0 +1,2 @@
+/** Click and keyboard accessible help; no hover dependency. */
+export function helpDisclosure({label,content}={}){if(!label||!content)throw Error('��Ϊ��ʵ�ʰ�����ֵ�����ݴ����������');const details=document.createElement('details');details.className='miao-ui';const summary=document.createElement('summary');summary.textContent=label;details.append(summary,typeof content==='string'?document.createTextNode(content):content);return details;}

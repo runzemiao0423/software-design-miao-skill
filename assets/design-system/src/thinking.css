@@ -1,0 +1,6 @@
+/* Exact approved dot animation, scoped away from application classes. */
+.miao-thinking{display:flex;align-items:center;gap:9px;height:36px;isolation:isolate}
+.miao-thinking-dot{width:9px;height:9px;border-radius:50%;background:#86a9c7;animation:miao-thinking-alive 1800ms infinite;transform-origin:center bottom;will-change:transform,opacity}
+.miao-thinking-dot:nth-child(2){animation-delay:-1560ms;background:#779ebb}.miao-thinking-dot:nth-child(3){animation-delay:-1320ms;background:#98b5cd}
+@keyframes miao-thinking-alive{0%,58%,100%{transform:translateY(0) scale(1);opacity:.48}12%{transform:translateY(2px) scale(1.12,.85);opacity:.65}28%{transform:translateY(-8px) scale(.93,1.1);opacity:1;animation-timing-function:cubic-bezier(.3,0,.65,1)}43%{transform:translateY(1px) scale(1.08,.92);opacity:.8}51%{transform:translateY(-2px) scale(.98,1.02);opacity:.65}}
+@media(prefers-reduced-motion:reduce){.miao-thinking-dot{animation:none;opacity:.7;will-change:auto}}

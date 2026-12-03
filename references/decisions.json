@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "phase": "standalone-personal-software-design",
+  "authority": "�û���ȷ�ϵĿ���Ŀ����������ƾ������� Skill �԰������������κ���Դ��Ŀ",
+  "confirmed": [
+    {
+      "id": "design.color",
+      "status": "confirmed",
+      "decision": "��͵ͱ�����ɫ��Σ�ղ�����ʾ��",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.background",
+      "status": "confirmed",
+      "decision": "��Ӧ�þ���",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.transparency",
+      "status": "confirmed",
+      "decision": "����ҳ����Ӧ�ÿ�Ƭ͸���ʸ�Ϊ��׼",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.radius.navigation",
+      "status": "confirmed",
+      "decision": "�ײ���������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.radius.card",
+      "status": "confirmed",
+      "decision": "Ӧ���ҵ�ҳ�濨Ƭ",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.radius.input",
+      "status": "confirmed",
+      "decision": "���üȶ���ϵ�����������ͼ����",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.shadow",
+      "status": "confirmed",
+      "decision": "��ɢ��������ӯ����",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.border",
+      "status": "confirmed",
+      "decision": "���������ο�ͼ�е�ǳɫϸ�߿򣬸�����ȫ��Ҫ�߿����ʱ���",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.typography",
+      "status": "confirmed",
+      "decision": "�ֺŲ���ʶȣ���Ҫ����ϸ��ǳͻ���ص㣻��������δ��",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.icons",
+      "status": "confirmed",
+      "decision": "�Դֿ�������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.spacing",
+      "status": "confirmed",
+      "decision": "��������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.buttons",
+      "status": "confirmed",
+      "decision": "��������͸��������������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.selection",
+      "status": "confirmed",
+      "decision": "���������ҵף�ͼ������������������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.input",
+      "status": "confirmed",
+      "decision": "�ο���ͼ�������У����ּȶ�͸������Բ��",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.empty",
+      "status": "confirmed",
+      "decision": "���Ե�ǰӦ��Logo������˵��",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.feedback",
+      "status": "confirmed",
+      "decision": "���ݸ��֣���Ҫ���Ʒ��պ�����������͵�չʾ",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.scrollbar",
+      "status": "confirmed",
+      "decision": "ƽʱ���أ�����ʱϸ����ʾ",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.scrollTop",
+      "status": "confirmed",
+      "decision": "���뱣��ĥɰ����������",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.gear",
+      "status": "confirmed",
+      "decision": "��ͣ��ת�����·���",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.card",
+      "status": "confirmed",
+      "decision": "��������΢����",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.page",
+      "status": "confirmed",
+      "decision": "�ӵ��λ��չ������ԭ����ջ�",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.backdrop",
+      "status": "confirmed",
+      "decision": "ʵʱ��˹ģ�������仯",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.slider",
+      "status": "confirmed",
+      "decision": "������΢�ص�",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.collapse",
+      "status": "confirmed",
+      "decision": "�������Ż�",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.ripple",
+      "status": "confirmed",
+      "decision": "����",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.touch",
+      "status": "confirmed",
+      "decision": "����΢�����ɿ��ָ�",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.thinking",
+      "status": "confirmed",
+      "decision": "��ȷ������Բ������������΢�ص�",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.motion.timing",
+      "status": "confirmed",
+      "decision": "��������չ���ر������䣬���С",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "design.copy",
+      "status": "confirmed",
+      "decision": "�����ǲ�Ʒ������˵���飻������¶����ɾ����Ҫ��Ϣ",
+      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+    },
+    {
+      "id": "engineering.1",
+      "status": "confirmed",
+      "decision": "�������жϺͷ���"
+    },
+    {
+      "id": "engineering.2",
+      "status": "confirmed",
+      "decision": "�����������ѻ�"
+    },
+    {
+      "id": "engineering.3",
+      "status": "confirmed",
+      "decision": "�б�λ�������仯"
+    },
+    {
+      "id": "engineering.4",
+      "status": "confirmed",
+      "decision": "����������ߴ���Ȼ�ν�"
+    },
+    {
+      "id": "engineering.5",
+      "status": "confirmed",
+      "decision": "������������"
+    },
+    {
+      "id": "engineering.6",
+      "status": "confirmed",
+      "decision": "ͬ����������Э��"
+    },
+    {
+      "id": "engineering.7",
+      "status": "confirmed",
+      "decision": "��������"
+    },
+    {
+      "id": "engineering.8",
+      "status": "confirmed",
+      "decision": "������֤�Ҳ������Ը�Ч��"
+    },
+    {
+      "id": "engineering.9",
+      "status": "confirmed",
+      "decision": "ϵͳ���ٶ�̬Ч������"
+    }
+  ],
+  "pending": [
+    {
+      "id": "brandColors",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "typeScale",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "spacingScale",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "radiusScale",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "opacityTokens",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "shadowTokens",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "borderTokens",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "motionDurationsExceptThinking",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "blurRadii",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "easingAndOvershoot",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "scrollMapping",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "missingOriginFallback",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    },
+    {
+      "id": "deviceMatrixAndPerformanceThresholds",
+      "status": "pending-confirmation",
+      "value": null,
+      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+    }
+  ],
+  "undetermined": [
+    {
+      "id": "fontFamily",
+      "status": "undetermined",
+      "reason": "û��ѡ���������"
+    },
+    {
+      "id": "appBackground",
+      "status": "app-specific",
+      "reason": "��ȷ�ϱ�����ÿ��Ӧ�þ������ⲻ����Ҫͳһ��ȱ��"
+    },
+    {
+      "id": "uncoveredScenarios",
+      "status": "undetermined",
+      "reason": "��������������������������������"
+    }
+  ],
+  "excluded": [
+    "�߸���",
+    "�������",
+    "�����϶�����",
+    "�Ӿɴ����Զ��϶����չ淶",
+    "ǿ��ͳһӦ�ñ���",
+    "δ����Ȩ�޸�ҵ���߼�",
+    "�Զ�����ȹ���������Ϊǿ��ģ�����",
+    "����ƹ�����Ϊ�������ּ�"
+  ],
+  "superseded": [
+    {
+      "decision": "�߸��ʸ�",
+      "replacement": "��͵ͱ�����ɫ"
+    },
+    {
+      "decision": "��ȫ��Ҫ�߿�",
+      "replacement": "�����ο�ͼ���������ֵ�ǳɫϸ�߿�"
+    },
+    {
+      "decision": "�����ͼ��Բ��",
+      "replacement": "ֻ�ο������У�Բ�����üȶ���ϵ"
+    },
+    {
+      "decision": "���Ƶ���ȡ�������չ",
+      "replacement": "ҳ��ӵ��λ��չ������ԭ����ջ�"
+    }
+  ],
+  "outOfScope": [
+    "�Զ����桢ɾ��ȷ�ϡ�����λ�á�����У���ҵ����Ϊ��������������Զ�ʵʩ",
+    "ȫ��ҵ��ҳ���ع�",
+    "δ��ȷ�ϵĿɼ����ܽ���",
+    "��������"
+  ]
+}
