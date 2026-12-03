@@ -2,226 +2,226 @@
   "schemaVersion": 1,
   "version": "0.1.0",
   "phase": "standalone-personal-software-design",
-  "authority": "�û���ȷ�ϵĿ���Ŀ����������ƾ������� Skill �԰������������κ���Դ��Ŀ",
+  "authority": "用户已确认的跨项目个人软件设计决定；本 Skill 自包含，不依赖任何来源项目",
   "confirmed": [
     {
       "id": "design.color",
       "status": "confirmed",
-      "decision": "��͵ͱ�����ɫ��Σ�ղ�����ʾ��",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "柔和低饱和蓝色；危险操作警示红",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.background",
       "status": "confirmed",
-      "decision": "��Ӧ�þ���",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "按应用决定",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.transparency",
       "status": "confirmed",
-      "decision": "����ҳ����Ӧ�ÿ�Ƭ͸���ʸ�Ϊ��׼",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "以主页三个应用卡片透明质感为基准",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.radius.navigation",
       "status": "confirmed",
-      "decision": "�ײ���������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "底部导航胶囊",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.radius.card",
       "status": "confirmed",
-      "decision": "Ӧ���ҵ�ҳ�濨Ƭ",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "应用我的页面卡片",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.radius.input",
       "status": "confirmed",
-      "decision": "���üȶ���ϵ�����������ͼ����",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "沿用既定体系，不从输入截图另定",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.shadow",
       "status": "confirmed",
-      "decision": "��ɢ��������ӯ����",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "柔散、淡、轻盈悬浮",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.border",
       "status": "confirmed",
-      "decision": "���������ο�ͼ�е�ǳɫϸ�߿򣬸�����ȫ��Ҫ�߿����ʱ���",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "允许导航参考图中的浅色细边框，覆盖完全不要边框的临时意见",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.typography",
       "status": "confirmed",
-      "decision": "�ֺŲ���ʶȣ���Ҫ����ϸ��ǳͻ���ص㣻��������δ��",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "字号差距适度，主要靠粗细深浅突出重点；具体字体未定",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.icons",
       "status": "confirmed",
-      "decision": "�Դֿ�������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "稍粗空心线条",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.spacing",
       "status": "confirmed",
-      "decision": "��������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "宽松留白",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.buttons",
       "status": "confirmed",
-      "decision": "��������͸��������������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "淡柔蓝半透明底与稍深蓝字",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.selection",
       "status": "confirmed",
-      "decision": "���������ҵף�ͼ������������������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "淡柔蓝胶囊底，图标文字稍深，无明显描边",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.input",
       "status": "confirmed",
-      "decision": "�ο���ͼ�������У����ּȶ�͸������Բ��",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "参考截图的悬浮感，保持既定透明度与圆角",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.empty",
       "status": "confirmed",
-      "decision": "���Ե�ǰӦ��Logo������˵��",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "淡显当前应用Logo，不堆说明",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.feedback",
       "status": "confirmed",
-      "decision": "���ݸ��֣���Ҫ���Ʒ��պ�����������͵�չʾ",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "短暂浮现；必要限制风险和需修正错误就地展示",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.scrollbar",
       "status": "confirmed",
-      "decision": "ƽʱ���أ�����ʱϸ����ʾ",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "平时隐藏，滚动时细淡显示",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.scrollTop",
       "status": "confirmed",
-      "decision": "���뱣��ĥɰ����������",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "必须保留磨砂和连续渐隐",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.gear",
       "status": "confirmed",
-      "decision": "��ͣ��ת�����·���",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "悬停旋转、按下反馈",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.card",
       "status": "confirmed",
-      "decision": "��������΢����",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "磁吸般轻微浮起",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.page",
       "status": "confirmed",
-      "decision": "�ӵ��λ��չ������ԭ����ջ�",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "从点击位置展开、向原入口收回",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.backdrop",
       "status": "confirmed",
-      "decision": "ʵʱ��˹ģ�������仯",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "实时高斯模糊连续变化",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.slider",
       "status": "confirmed",
-      "decision": "������΢�ص�",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "滑动轻微回弹",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.collapse",
       "status": "confirmed",
-      "decision": "�������Ż�",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "保留并优化",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.ripple",
       "status": "confirmed",
-      "decision": "����",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "禁用",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.touch",
       "status": "confirmed",
-      "decision": "����΢�����ɿ��ָ�",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "按下微缩、松开恢复",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.thinking",
       "status": "confirmed",
-      "decision": "��ȷ������Բ������������΢�ص�",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "已确认柔蓝圆点错落起伏及轻微回弹",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.motion.timing",
       "status": "confirmed",
-      "decision": "��������չ���ر������䣬���С",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "出现稍舒展，关闭稍利落，差距小",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "design.copy",
       "status": "confirmed",
-      "decision": "�����ǲ�Ʒ������˵���飻������¶����ɾ����Ҫ��Ϣ",
-      "parameterStatus": "δ�궨����ֵ������Ϊ���չ淶"
+      "decision": "界面是产品而不是说明书；渐进披露，不删除必要信息",
+      "parameterStatus": "未标定的数值不可视为最终规范"
     },
     {
       "id": "engineering.1",
       "status": "confirmed",
-      "decision": "�������жϺͷ���"
+      "decision": "动画可中断和反向"
     },
     {
       "id": "engineering.2",
       "status": "confirmed",
-      "decision": "�����������ѻ�"
+      "decision": "连续操作不堆积"
     },
     {
       "id": "engineering.3",
       "status": "confirmed",
-      "decision": "�б�λ�������仯"
+      "decision": "列表位置连续变化"
     },
     {
       "id": "engineering.4",
       "status": "confirmed",
-      "decision": "����������ߴ���Ȼ�ν�"
+      "decision": "加载内容与尺寸自然衔接"
     },
     {
       "id": "engineering.5",
       "status": "confirmed",
-      "decision": "������������"
+      "decision": "滚动联动连续"
     },
     {
       "id": "engineering.6",
       "status": "confirmed",
-      "decision": "ͬ����������Э��"
+      "decision": "同操作多属性协调"
     },
     {
       "id": "engineering.7",
       "status": "confirmed",
-      "decision": "��������"
+      "decision": "触屏适配"
     },
     {
       "id": "engineering.8",
       "status": "confirmed",
-      "decision": "������֤�Ҳ������Ը�Ч��"
+      "decision": "性能验证且不得擅自改效果"
     },
     {
       "id": "engineering.9",
       "status": "confirmed",
-      "decision": "ϵͳ���ٶ�̬Ч������"
+      "decision": "系统减少动态效果适配"
     }
   ],
   "pending": [
@@ -229,130 +229,130 @@
       "id": "brandColors",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "typeScale",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "spacingScale",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "radiusScale",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "opacityTokens",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "shadowTokens",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "borderTokens",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "motionDurationsExceptThinking",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "blurRadii",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "easingAndOvershoot",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "scrollMapping",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "missingOriginFallback",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     },
     {
       "id": "deviceMatrixAndPerformanceThresholds",
       "status": "pending-confirmation",
       "value": null,
-      "action": "��ȡ��Դ��������С��ѡ��ȷ�Ϻ������Ϊ��׼"
+      "action": "提取来源或制作最小候选，确认后才升级为标准"
     }
   ],
   "undetermined": [
     {
       "id": "fontFamily",
       "status": "undetermined",
-      "reason": "û��ѡ���������"
+      "reason": "没有选定字体家族"
     },
     {
       "id": "appBackground",
       "status": "app-specific",
-      "reason": "��ȷ�ϱ�����ÿ��Ӧ�þ������ⲻ����Ҫͳһ��ȱ��"
+      "reason": "已确认背景由每个应用决定；这不是需要统一的缺口"
     },
     {
       "id": "uncoveredScenarios",
       "status": "undetermined",
-      "reason": "��������������������������������"
+      "reason": "新增场景先提出方案，不另造设计语言"
     }
   ],
   "excluded": [
-    "�߸���",
-    "�������",
-    "�����϶�����",
-    "�Ӿɴ����Զ��϶����չ淶",
-    "ǿ��ͳһӦ�ñ���",
-    "δ����Ȩ�޸�ҵ���߼�",
-    "�Զ�����ȹ���������Ϊǿ��ģ�����",
-    "����ƹ�����Ϊ�������ּ�"
+    "线稿风格",
+    "点击涟漪",
+    "新增拖动手势",
+    "从旧代码自动认定最终规范",
+    "强制统一应用背景",
+    "未经授权修改业务逻辑",
+    "自动保存等功能讨论作为强制模板规则",
+    "将审计工具作为软件脚手架"
   ],
   "superseded": [
     {
-      "decision": "�߸��ʸ�",
-      "replacement": "��͵ͱ�����ɫ"
+      "decision": "线稿质感",
+      "replacement": "柔和低饱和蓝色"
     },
     {
-      "decision": "��ȫ��Ҫ�߿�",
-      "replacement": "�����ο�ͼ���������ֵ�ǳɫϸ�߿�"
+      "decision": "完全不要边框",
+      "replacement": "允许参考图中若隐若现的浅色细边框"
     },
     {
-      "decision": "�����ͼ��Բ��",
-      "replacement": "ֻ�ο������У�Բ�����üȶ���ϵ"
+      "decision": "输入截图的圆角",
+      "replacement": "只参考悬浮感，圆角沿用既定体系"
     },
     {
-      "decision": "���Ƶ���ȡ�������չ",
-      "replacement": "ҳ��ӵ��λ��չ������ԭ����ջ�"
+      "decision": "轻移淡入取代点击扩展",
+      "replacement": "页面从点击位置展开、向原入口收回"
     }
   ],
   "outOfScope": [
-    "�Զ����桢ɾ��ȷ�ϡ�����λ�á�����У���ҵ����Ϊ��������������Զ�ʵʩ",
-    "ȫ��ҵ��ҳ���ع�",
-    "δ��ȷ�ϵĿɼ����ܽ���",
-    "��������"
+    "自动保存、删除确认、返回位置、表单校验等业务行为，不因设计讨论自动实施",
+    "全面业务页面重构",
+    "未经确认的可见性能降级",
+    "生产部署"
   ]
 }
